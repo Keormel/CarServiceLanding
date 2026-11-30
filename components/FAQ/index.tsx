@@ -17,12 +17,7 @@ export default function FAQ() {
     <section id="faq" className="section-pad scroll-mt-20 border-y border-white/10 bg-graphite/[0.45]">
       <div className="container-px">
         <Reveal>
-          <SectionHeading
-            eyebrow="FAQ"
-            title={faq.title}
-            text={faq.text}
-            align="center"
-          />
+          <SectionHeading title={faq.title} align="center" />
         </Reveal>
 
         <div className="mx-auto max-w-4xl space-y-3">

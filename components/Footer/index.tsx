@@ -44,9 +44,8 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-8 flex flex-col gap-3 border-t border-white/10 pt-6 text-sm text-white/40 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-8 border-t border-white/10 pt-6 text-sm text-white/40">
           <p>© {year} {siteConfig.name}. {footer.rights}</p>
-          <p>{footer.warranty}</p>
         </div>
       </div>
     </footer>

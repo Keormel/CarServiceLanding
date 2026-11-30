@@ -57,14 +57,6 @@ export default function Header() {
 
         <div className="hidden items-center gap-3 md:flex">
           <ButtonLink
-            href="#booking"
-            variant="secondary"
-            size="sm"
-            aria-label={dictionary.header.bookAria}
-          >
-            {dictionary.header.book}
-          </ButtonLink>
-          <ButtonLink
             href={siteConfig.phoneHref}
             size="sm"
             icon={<Phone className="h-4 w-4" aria-hidden="true" />}
@@ -113,18 +105,13 @@ export default function Header() {
                 </a>
               ))}
               <LanguageSwitcher className="mt-4 w-full justify-center" />
-              <div className="mt-4 grid gap-3 sm:grid-cols-2">
-                <ButtonLink href="#booking" onClick={() => setOpen(false)}>
-                  {dictionary.header.book}
-                </ButtonLink>
-                <ButtonLink
-                  href={siteConfig.phoneHref}
-                  variant="secondary"
-                  icon={<Phone className="h-4 w-4" aria-hidden="true" />}
-                >
-                  {dictionary.header.call}
-                </ButtonLink>
-              </div>
+              <ButtonLink
+                href={siteConfig.phoneHref}
+                className="mt-4"
+                icon={<Phone className="h-4 w-4" aria-hidden="true" />}
+              >
+                {dictionary.header.call}: {siteConfig.phone}
+              </ButtonLink>
             </nav>
           </motion.div>
         ) : null}

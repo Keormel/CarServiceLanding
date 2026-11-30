@@ -1,12 +1,10 @@
 export const siteConfig = {
   name: "Aleks-Blitz",
   description:
-    "Service auto premium în Chișinău: diagnosticare, reparații motor, suspensie, frâne, electrică auto și mentenanță cu garanție.",
+    "Service auto în Drochia: diagnosticare, motor, suspensie, frâne, electrică și reparația cutiei de viteze manuale. Garanție 6 luni.",
   url: "https://aleks-blitz.md",
   phone: "+373 60 123 456",
   phoneHref: "tel:+37360123456",
-  whatsappHref:
-    "https://wa.me/37360123456?text=Salut%2C%20vreau%20o%20programare%20la%20Aleks-Blitz",
   email: "service@aleks-blitz.md",
   address: "Drochia, Str. Industriala 2",
   workingHours: "09:00-19:00",

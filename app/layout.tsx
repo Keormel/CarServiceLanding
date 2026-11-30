@@ -12,17 +12,17 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "Aleks-Blitz — service auto premium în Chișinău",
+    default: "Aleks-Blitz — service auto în Drochia",
     template: "%s | Aleks-Blitz"
   },
   description: siteConfig.description,
   keywords: [
-    "service auto Chișinău",
-    "reparații auto Moldova",
+    "service auto Drochia",
+    "reparații auto Drochia",
     "diagnosticare auto",
     "schimb ulei",
     "reparații motor",
-    "autoservice premium"
+    "reparație cutie de viteze manuală"
   ],
   authors: [{ name: "Aleks-Blitz" }],
   creator: "Aleks-Blitz",
@@ -34,20 +34,20 @@ export const metadata: Metadata = {
     locale: "ro_MD",
     url: "/",
     siteName: siteConfig.name,
-    title: "Aleks-Blitz — service auto premium în Chișinău",
+    title: "Aleks-Blitz — service auto în Drochia",
     description: siteConfig.description,
     images: [
       {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Aleks-Blitz — service auto premium"
+        alt: "Aleks-Blitz — service auto în Drochia"
       }
     ]
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aleks-Blitz — service auto premium în Chișinău",
+    title: "Aleks-Blitz — service auto în Drochia",
     description: siteConfig.description,
     images: ["/opengraph-image"]
   },

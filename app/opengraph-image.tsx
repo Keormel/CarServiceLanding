@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
-export const alt = "Aleks-Blitz — service auto premium";
+export const alt = "Aleks-Blitz — service auto în Drochia";
 export const size = {
   width: 1200,
   height: 630
@@ -45,7 +45,7 @@ export default function Image() {
         </div>
         <div>
           <div style={{ fontSize: 78, fontWeight: 900, maxWidth: 860 }}>
-            Service auto premium în Chișinău
+            Service auto în Drochia
           </div>
           <div
             style={{
@@ -55,7 +55,7 @@ export default function Image() {
               maxWidth: 760
             }}
           >
-            Diagnosticare, reparații și întreținere auto cu garanție
+            Diagnosticare și reparații auto. Garanție 6 luni
           </div>
         </div>
       </div>
