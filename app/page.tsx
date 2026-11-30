@@ -2,7 +2,6 @@ import Contact from "@/components/Contact";
 import FAQ from "@/components/FAQ";
 import FloatingActions from "@/components/UI/FloatingActions";
 import Footer from "@/components/Footer";
-import Gallery from "@/components/Gallery";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import LanguageProvider from "@/components/UI/LanguageProvider";
@@ -59,7 +58,6 @@ export default function Home() {
           <Hero />
           <Services />
           <WhyUs />
-          <Gallery />
           <FAQ />
           <Contact />
         </main>

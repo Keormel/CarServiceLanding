@@ -17,7 +17,6 @@ export const dictionaries = {
     },
     nav: [
       { href: "#services", label: "Servicii" },
-      { href: "#gallery", label: "Galerie" },
       { href: "#faq", label: "Întrebări" },
       { href: "#contact", label: "Contacte" }
     ],
@@ -66,15 +65,6 @@ export const dictionaries = {
         { title: "Garanție 6 luni", text: "Pentru lucrări și piesele montate." },
         { title: "Preț corect", text: "Spunem prețul înainte de lucrări." }
       ]
-    },
-    gallery: {
-      eyebrow: "Galerie",
-      title: "Atelierul nostru",
-      photoAlt: "Fotografie din service-ul Aleks-Blitz",
-      open: "Mărește fotografia",
-      close: "Închide",
-      previous: "Fotografia precedentă",
-      next: "Fotografia următoare"
     },
     faq: {
       title: "Întrebări frecvente",
@@ -136,7 +126,6 @@ export const dictionaries = {
     },
     nav: [
       { href: "#services", label: "Услуги" },
-      { href: "#gallery", label: "Галерея" },
       { href: "#faq", label: "Вопросы" },
       { href: "#contact", label: "Контакты" }
     ],
@@ -185,15 +174,6 @@ export const dictionaries = {
         { title: "Гарантия 6 месяцев", text: "На работы и установленные детали." },
         { title: "Честная цена", text: "Называем цену до начала работ." }
       ]
-    },
-    gallery: {
-      eyebrow: "Галерея",
-      title: "Наша мастерская",
-      photoAlt: "Фото автосервиса Aleks-Blitz",
-      open: "Увеличить фото",
-      close: "Закрыть",
-      previous: "Предыдущее фото",
-      next: "Следующее фото"
     },
     faq: {
       title: "Частые вопросы",
@@ -255,7 +235,6 @@ export const dictionaries = {
     },
     nav: [
       { href: "#services", label: "Services" },
-      { href: "#gallery", label: "Gallery" },
       { href: "#faq", label: "FAQ" },
       { href: "#contact", label: "Contact" }
     ],
@@ -304,15 +283,6 @@ export const dictionaries = {
         { title: "6-month warranty", text: "On labor and installed parts." },
         { title: "Fair price", text: "We tell you the price before we start." }
       ]
-    },
-    gallery: {
-      eyebrow: "Gallery",
-      title: "Our workshop",
-      photoAlt: "Photo of the Aleks-Blitz car service",
-      open: "Enlarge photo",
-      close: "Close",
-      previous: "Previous photo",
-      next: "Next photo"
     },
     faq: {
       title: "Frequently asked questions",
