@@ -8,7 +8,11 @@ export const size = {
 };
 export const contentType = "image/png";
 
-export default function Image() {
+export default async function Image() {
+  const logo = await fetch(new URL("../public/logo-site.png", import.meta.url)).then((res) =>
+    res.arrayBuffer()
+  );
+
   return new ImageResponse(
     (
       <div
@@ -25,25 +29,9 @@ export default function Image() {
           fontFamily: "Arial"
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", gap: 22 }}>
-          <div
-            style={{
-              width: 74,
-              height: 74,
-              border: "3px solid rgba(255,255,255,0.82)",
-              borderRadius: 8,
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              fontSize: 34,
-              fontWeight: 800
-            }}
-          >
-            AB
-          </div>
-          <div style={{ fontSize: 42, fontWeight: 800 }}>Aleks-Blitz</div>
-        </div>
-        <div>
+        {/* eslint-disable-next-line @next/next/no-img-element, jsx-a11y/alt-text */}
+        <img src={logo as unknown as string} width={480} height={162} />
+        <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ fontSize: 78, fontWeight: 900, maxWidth: 860 }}>
             Service auto în Drochia
           </div>

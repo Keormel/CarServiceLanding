@@ -1,24 +1,22 @@
 "use client";
 
-import { Clock, Mail, MapPin, Phone } from "lucide-react";
+import { Clock, ExternalLink, Mail, MapPin, Navigation, Phone } from "lucide-react";
 import { ButtonLink } from "@/components/UI/Button";
 import { useLanguage } from "@/components/UI/LanguageProvider";
 import Reveal from "@/components/UI/Reveal";
 import SectionHeading from "@/components/UI/SectionHeading";
-import { siteConfig } from "@/lib/site";
+import { getMapDirectionsHref, getMapEmbedSrc, siteConfig } from "@/lib/site";
 
 export default function Contact() {
-  const { dictionary } = useLanguage();
+  const { dictionary, locale } = useLanguage();
   const contact = dictionary.contact;
-  const mapSrc = `https://www.google.com/maps?q=${encodeURIComponent(
-    siteConfig.mapQuery
-  )}&output=embed`;
+  const mapSrc = getMapEmbedSrc(locale);
   const contacts = [
     {
       icon: MapPin,
       label: contact.labels.address,
       value: siteConfig.address,
-      href: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(siteConfig.mapQuery)}`
+      href: siteConfig.map.shareUrl
     },
     {
       icon: Phone,
@@ -93,15 +91,36 @@ export default function Contact() {
           </Reveal>
 
           <Reveal delay={0.08}>
-            <div className="h-full overflow-hidden rounded-lg border border-white/10 bg-graphite">
+            <div className="relative h-full overflow-hidden rounded-lg border border-white/10 bg-graphite">
               <iframe
+                key={locale}
                 title={contact.mapTitle}
                 src={mapSrc}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                className="h-72 w-full border-0 grayscale invert-[0.9] contrast-125 md:h-96 lg:h-full lg:min-h-[28rem]"
+                className="h-80 w-full border-0 md:h-96 lg:h-full lg:min-h-[28rem]"
                 allowFullScreen
               />
+              <div className="pointer-events-none absolute inset-x-3 bottom-3 flex flex-wrap justify-end gap-2">
+                <a
+                  href={siteConfig.map.shareUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="focus-ring pointer-events-auto inline-flex items-center gap-2 rounded-lg border border-white/10 bg-carbon/90 px-4 py-2.5 text-sm font-bold text-white shadow-panel backdrop-blur-md transition hover:border-signal/60"
+                >
+                  <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                  {contact.openMap}
+                </a>
+                <a
+                  href={getMapDirectionsHref()}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="focus-ring pointer-events-auto inline-flex items-center gap-2 rounded-lg bg-signal px-4 py-2.5 text-sm font-bold text-white shadow-red-glow transition hover:bg-[#c81627]"
+                >
+                  <Navigation className="h-4 w-4" aria-hidden="true" />
+                  {contact.route}
+                </a>
+              </div>
             </div>
           </Reveal>
         </div>

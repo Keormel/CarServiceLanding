@@ -27,6 +27,12 @@ const jsonLd = {
     addressLocality: "Drochia",
     addressCountry: "MD"
   },
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: siteConfig.map.lat,
+    longitude: siteConfig.map.lng
+  },
+  hasMap: siteConfig.map.shareUrl,
   openingHoursSpecification: [
     {
       "@type": "OpeningHoursSpecification",

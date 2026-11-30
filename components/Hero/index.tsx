@@ -2,10 +2,23 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
-import { MapPin, Phone } from "lucide-react";
+import {
+  Award,
+  BadgeCheck,
+  CalendarClock,
+  MapPin,
+  Phone,
+  ShieldCheck,
+  Timer,
+  Wrench
+} from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 import { ButtonLink } from "@/components/UI/Button";
 import { useLanguage } from "@/components/UI/LanguageProvider";
+import Logo from "@/components/UI/Logo";
 import { siteConfig } from "@/lib/site";
+
+const statIcons: LucideIcon[] = [Award, ShieldCheck, Timer, CalendarClock, Wrench, BadgeCheck];
 
 export default function Hero() {
   const { dictionary } = useLanguage();
@@ -35,6 +48,8 @@ export default function Hero() {
           transition={{ duration: 0.75, ease: "easeOut" }}
           className="max-w-3xl"
         >
+          <Logo size="lg" priority className="mb-8 drop-shadow-[0_12px_40px_rgba(225,29,46,0.25)]" />
+
           <div className="mb-6 inline-flex items-center gap-2 rounded-lg border border-white/[0.12] bg-white/[0.08] px-3 py-2 text-sm font-semibold text-white/[0.78] backdrop-blur-lg">
             <MapPin className="h-4 w-4 text-signal" aria-hidden="true" />
             {hero.badge}
@@ -59,16 +74,27 @@ export default function Hero() {
             {hero.call}: {siteConfig.phone}
           </ButtonLink>
 
-          <div className="mt-10 grid max-w-md grid-cols-2 gap-3">
-            {hero.stats.map((item) => (
-              <div
-                key={item.label}
-                className="rounded-lg border border-white/10 bg-white/[0.08] p-4 backdrop-blur-lg"
-              >
-                <p className="text-2xl font-black text-white">{item.value}</p>
-                <p className="mt-1 text-xs font-semibold text-white/[0.56]">{item.label}</p>
-              </div>
-            ))}
+          <div className="mt-10 grid max-w-2xl grid-cols-2 gap-3 sm:grid-cols-3">
+            {hero.stats.map((item, index) => {
+              const Icon = statIcons[index] ?? Award;
+              return (
+                <motion.div
+                  key={item.label}
+                  initial={{ opacity: 0, y: 16 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.45, delay: 0.35 + index * 0.07, ease: "easeOut" }}
+                  className="group relative overflow-hidden rounded-lg border border-white/10 bg-white/[0.08] p-4 backdrop-blur-lg transition hover:border-signal/50 hover:bg-white/[0.1]"
+                >
+                  <span
+                    className="absolute inset-x-0 top-0 h-0.5 bg-gradient-to-r from-signal to-transparent opacity-70"
+                    aria-hidden="true"
+                  />
+                  <Icon className="h-5 w-5 text-signal" aria-hidden="true" />
+                  <p className="mt-3 text-xl font-black text-white sm:text-2xl">{item.value}</p>
+                  <p className="mt-1 text-xs font-semibold text-white/[0.6]">{item.label}</p>
+                </motion.div>
+              );
+            })}
           </div>
         </motion.div>
       </div>

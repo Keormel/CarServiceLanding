@@ -14,7 +14,7 @@ export default function Footer() {
       <div className="container-px">
         <div className="grid gap-8 lg:grid-cols-[1fr_1.4fr_1fr]">
           <div>
-            <Logo />
+            <Logo size="md" />
             <p className="mt-4 max-w-sm text-sm leading-6 text-white/[0.54]">
               {footer.text}
             </p>

@@ -40,7 +40,7 @@ export default function Header() {
     >
       <div className="container-px flex h-16 items-center justify-between gap-5 md:h-20">
         <a href="#top" aria-label={dictionary.header.homeLabel} className="focus-ring rounded-lg">
-          <Logo />
+          <Logo priority />
         </a>
 
         <nav className="hidden items-center gap-1 lg:flex" aria-label={dictionary.header.menuLabel}>

@@ -33,7 +33,11 @@ export const dictionaries = {
     hero: {
       stats: [
         { value: "10+", label: "ani experiență" },
-        { value: "6 luni", label: "garanție" }
+        { value: "6 luni", label: "garanție la lucrări" },
+        { value: "40–60", label: "minute diagnosticare" },
+        { value: "Lun–Sâm", label: "09:00–19:00" },
+        { value: "7", label: "tipuri de lucrări" },
+        { value: "0", label: "costuri ascunse" }
       ],
       imageAlt: "Atelier auto cu automobil pe elevator",
       badge: "Service auto în Drochia",
@@ -108,7 +112,9 @@ export const dictionaries = {
         email: "Email",
         hours: "Program"
       },
-      mapTitle: "Aleks-Blitz pe hartă"
+      mapTitle: "Aleks-Blitz pe hartă",
+      openMap: "Deschide în Google Maps",
+      route: "Traseu"
     },
     footer: {
       text: "Service auto în Drochia. Garanție 6 luni.",
@@ -146,7 +152,11 @@ export const dictionaries = {
     hero: {
       stats: [
         { value: "10+", label: "лет опыта" },
-        { value: "6 мес.", label: "гарантия" }
+        { value: "6 мес.", label: "гарантия на работы" },
+        { value: "40–60", label: "минут диагностика" },
+        { value: "Пн–Сб", label: "09:00–19:00" },
+        { value: "7", label: "направлений ремонта" },
+        { value: "0", label: "скрытых доплат" }
       ],
       imageAlt: "Автомастерская с автомобилем на подъемнике",
       badge: "Автосервис в Дрокии",
@@ -221,7 +231,9 @@ export const dictionaries = {
         email: "Email",
         hours: "Часы работы"
       },
-      mapTitle: "Aleks-Blitz на карте"
+      mapTitle: "Aleks-Blitz на карте",
+      openMap: "Открыть в Google Maps",
+      route: "Маршрут"
     },
     footer: {
       text: "Автосервис в Дрокии. Гарантия 6 месяцев.",
@@ -259,7 +271,11 @@ export const dictionaries = {
     hero: {
       stats: [
         { value: "10+", label: "years experience" },
-        { value: "6 mo.", label: "warranty" }
+        { value: "6 mo.", label: "labor warranty" },
+        { value: "40–60", label: "min diagnostics" },
+        { value: "Mon–Sat", label: "09:00–19:00" },
+        { value: "7", label: "service areas" },
+        { value: "0", label: "hidden fees" }
       ],
       imageAlt: "Auto workshop with a car on a lift",
       badge: "Car service in Drochia",
@@ -334,7 +350,9 @@ export const dictionaries = {
         email: "Email",
         hours: "Hours"
       },
-      mapTitle: "Aleks-Blitz on the map"
+      mapTitle: "Aleks-Blitz on the map",
+      openMap: "Open in Google Maps",
+      route: "Directions"
     },
     footer: {
       text: "Car service in Drochia. 6-month warranty.",
