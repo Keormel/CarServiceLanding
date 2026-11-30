@@ -1,6 +1,7 @@
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import { ImageResponse } from "next/og";
 
-export const runtime = "edge";
 export const alt = "Aleks-Blitz — service auto în Drochia";
 export const size = {
   width: 1200,
@@ -9,9 +10,9 @@ export const size = {
 export const contentType = "image/png";
 
 export default async function Image() {
-  const logo = await fetch(new URL("../public/logo-site.png", import.meta.url)).then((res) =>
-    res.arrayBuffer()
-  );
+  // Node runtime: картинка генерируется статически при сборке, edge-функции нет
+  const logoData = await readFile(join(process.cwd(), "public", "logo-site.png"));
+  const logo = `data:image/png;base64,${logoData.toString("base64")}`;
 
   return new ImageResponse(
     (
@@ -30,7 +31,7 @@ export default async function Image() {
         }}
       >
         {/* eslint-disable-next-line @next/next/no-img-element, jsx-a11y/alt-text */}
-        <img src={logo as unknown as string} width={480} height={162} />
+        <img src={logo} width={480} height={162} />
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ fontSize: 78, fontWeight: 900, maxWidth: 860 }}>
             Service auto în Drochia
