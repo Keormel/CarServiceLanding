@@ -1,8 +1,8 @@
 export const siteConfig = {
-  name: "Aleks-Blitz",
+  name: "Aleks-Blits",
   description:
     "Service auto în Drochia: diagnosticare, motor, suspensie, frâne, electrică și reparația cutiei de viteze manuale. Garanție 6 luni.",
-  url: "https://aleks-blitz.md",
+  url: "https://aleks-blits.md",
   phone: "+373 68 733 376",
   phoneHref: "tel:+37368733376",
   email: "aleksbl1tz77@bk.ru",

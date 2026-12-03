@@ -1,6 +1,6 @@
-# Aleks-Blitz Landing
+# Aleks-Blits Landing
 
-Landing page modern și adaptiv pentru service-ul auto Aleks-Blitz din Drochia.
+Landing page modern și adaptiv pentru service-ul auto Aleks-Blits din Drochia.
 
 ## Stack
 

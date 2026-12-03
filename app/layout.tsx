@@ -12,8 +12,8 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "Aleks-Blitz — service auto în Drochia",
-    template: "%s | Aleks-Blitz"
+    default: "Aleks-Blits — service auto în Drochia",
+    template: "%s | Aleks-Blits"
   },
   description: siteConfig.description,
   keywords: [
@@ -24,8 +24,8 @@ export const metadata: Metadata = {
     "reparații motor",
     "reparație cutie de viteze manuală"
   ],
-  authors: [{ name: "Aleks-Blitz" }],
-  creator: "Aleks-Blitz",
+  authors: [{ name: "Aleks-Blits" }],
+  creator: "Aleks-Blits",
   alternates: {
     canonical: "/"
   },
@@ -34,20 +34,20 @@ export const metadata: Metadata = {
     locale: "ro_MD",
     url: "/",
     siteName: siteConfig.name,
-    title: "Aleks-Blitz — service auto în Drochia",
+    title: "Aleks-Blits — service auto în Drochia",
     description: siteConfig.description,
     images: [
       {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Aleks-Blitz — service auto în Drochia"
+        alt: "Aleks-Blits — service auto în Drochia"
       }
     ]
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aleks-Blitz — service auto în Drochia",
+    title: "Aleks-Blits — service auto în Drochia",
     description: siteConfig.description,
     images: ["/opengraph-image"]
   },

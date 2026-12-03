@@ -22,7 +22,7 @@ export default function Logo({ className, size = "sm", priority = false }: LogoP
   return (
     <Image
       src={LOGO_SRC}
-      alt="Aleks-Blitz"
+      alt="Aleks-Blits"
       width={LOGO_WIDTH}
       height={LOGO_HEIGHT}
       priority={priority}

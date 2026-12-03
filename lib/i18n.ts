@@ -11,7 +11,7 @@ export const defaultLocale: Locale = "ru";
 export const dictionaries = {
   ro: {
     seo: {
-      title: "Aleks-Blitz — service auto în Drochia",
+      title: "Aleks-Blits — service auto în Drochia",
       description:
         "Service auto în Drochia: diagnosticare, motor, suspensie, frâne, electrică și reparația cutiei de viteze manuale. Garanție 6 luni."
     },
@@ -21,7 +21,7 @@ export const dictionaries = {
       { href: "#contact", label: "Contacte" }
     ],
     header: {
-      homeLabel: "Aleks-Blitz pagina principală",
+      homeLabel: "Aleks-Blits pagina principală",
       menuLabel: "Meniu principal",
       mobileMenuLabel: "Meniu mobil",
       callAria: "Sună la",
@@ -103,7 +103,7 @@ export const dictionaries = {
         hours: "Program"
       },
       schedule: "Lun–Vin, 09:00–19:00",
-      mapTitle: "Aleks-Blitz pe hartă",
+      mapTitle: "Aleks-Blits pe hartă",
       openMap: "Deschide în Google Maps",
       route: "Traseu"
     },
@@ -114,14 +114,14 @@ export const dictionaries = {
     },
     ui: {
       loader: "Se încarcă",
-      callLabel: "Sună la Aleks-Blitz",
+      callLabel: "Sună la Aleks-Blits",
       scrollTop: "Sus",
       languageLabel: "Alege limba"
     }
   },
   ru: {
     seo: {
-      title: "Aleks-Blitz — автосервис в Дрокии",
+      title: "Aleks-Blits — автосервис в Дрокии",
       description:
         "Автосервис в Дрокии: диагностика, двигатель, подвеска, тормоза, электрика и ремонт механической КПП. Гарантия 6 месяцев."
     },
@@ -131,7 +131,7 @@ export const dictionaries = {
       { href: "#contact", label: "Контакты" }
     ],
     header: {
-      homeLabel: "Aleks-Blitz на главную",
+      homeLabel: "Aleks-Blits на главную",
       menuLabel: "Основное меню",
       mobileMenuLabel: "Мобильное меню",
       callAria: "Позвонить",
@@ -213,7 +213,7 @@ export const dictionaries = {
         hours: "Часы работы"
       },
       schedule: "Пн–Пт, 09:00–19:00",
-      mapTitle: "Aleks-Blitz на карте",
+      mapTitle: "Aleks-Blits на карте",
       openMap: "Открыть в Google Maps",
       route: "Маршрут"
     },
@@ -224,14 +224,14 @@ export const dictionaries = {
     },
     ui: {
       loader: "Загрузка",
-      callLabel: "Позвонить в Aleks-Blitz",
+      callLabel: "Позвонить в Aleks-Blits",
       scrollTop: "Наверх",
       languageLabel: "Выберите язык"
     }
   },
   en: {
     seo: {
-      title: "Aleks-Blitz — car service in Drochia",
+      title: "Aleks-Blits — car service in Drochia",
       description:
         "Car service in Drochia: diagnostics, engine, suspension, brakes, electrics and manual gearbox repair. 6-month warranty."
     },
@@ -241,7 +241,7 @@ export const dictionaries = {
       { href: "#contact", label: "Contact" }
     ],
     header: {
-      homeLabel: "Aleks-Blitz home",
+      homeLabel: "Aleks-Blits home",
       menuLabel: "Main menu",
       mobileMenuLabel: "Mobile menu",
       callAria: "Call",
@@ -323,7 +323,7 @@ export const dictionaries = {
         hours: "Hours"
       },
       schedule: "Mon–Fri, 09:00–19:00",
-      mapTitle: "Aleks-Blitz on the map",
+      mapTitle: "Aleks-Blits on the map",
       openMap: "Open in Google Maps",
       route: "Directions"
     },
@@ -334,7 +334,7 @@ export const dictionaries = {
     },
     ui: {
       loader: "Loading",
-      callLabel: "Call Aleks-Blitz",
+      callLabel: "Call Aleks-Blits",
       scrollTop: "Back to top",
       languageLabel: "Choose language"
     }
