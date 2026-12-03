@@ -33,7 +33,7 @@ export default function Contact() {
     {
       icon: Clock,
       label: contact.labels.hours,
-      value: siteConfig.workingHours,
+      value: contact.schedule,
       href: null
     }
   ];

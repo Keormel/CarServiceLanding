@@ -31,10 +31,10 @@ export const dictionaries = {
     },
     hero: {
       stats: [
-        { value: "10+", label: "ani experiență" },
+        { value: "20+", label: "ani experiență" },
         { value: "6 luni", label: "garanție la lucrări" },
         { value: "40–60", label: "minute diagnosticare" },
-        { value: "Lun–Sâm", label: "09:00–19:00" },
+        { value: "Lun–Vin", label: "09:00–19:00" },
         { value: "7", label: "tipuri de lucrări" },
         { value: "0", label: "costuri ascunse" }
       ],
@@ -61,7 +61,7 @@ export const dictionaries = {
       eyebrow: "De ce noi",
       title: "Simplu și corect",
       items: [
-        { title: "Peste 10 ani experiență", text: "Lucrăm cu majoritatea mărcilor." },
+        { title: "Peste 20 ani experiență", text: "Lucrăm cu majoritatea mărcilor." },
         { title: "Garanție 6 luni", text: "Pentru lucrări și piesele montate." },
         { title: "Preț corect", text: "Spunem prețul înainte de lucrări." }
       ]
@@ -102,6 +102,7 @@ export const dictionaries = {
         email: "Email",
         hours: "Program"
       },
+      schedule: "Lun–Vin, 09:00–19:00",
       mapTitle: "Aleks-Blitz pe hartă",
       openMap: "Deschide în Google Maps",
       route: "Traseu"
@@ -140,10 +141,10 @@ export const dictionaries = {
     },
     hero: {
       stats: [
-        { value: "10+", label: "лет опыта" },
+        { value: "20+", label: "лет опыта" },
         { value: "6 мес.", label: "гарантия на работы" },
         { value: "40–60", label: "минут диагностика" },
-        { value: "Пн–Сб", label: "09:00–19:00" },
+        { value: "Пн–Пт", label: "09:00–19:00" },
         { value: "7", label: "направлений ремонта" },
         { value: "0", label: "скрытых доплат" }
       ],
@@ -170,7 +171,7 @@ export const dictionaries = {
       eyebrow: "Почему мы",
       title: "Просто и честно",
       items: [
-        { title: "Более 10 лет опыта", text: "Работаем с большинством марок." },
+        { title: "Более 20 лет опыта", text: "Работаем с большинством марок." },
         { title: "Гарантия 6 месяцев", text: "На работы и установленные детали." },
         { title: "Честная цена", text: "Называем цену до начала работ." }
       ]
@@ -211,6 +212,7 @@ export const dictionaries = {
         email: "Email",
         hours: "Часы работы"
       },
+      schedule: "Пн–Пт, 09:00–19:00",
       mapTitle: "Aleks-Blitz на карте",
       openMap: "Открыть в Google Maps",
       route: "Маршрут"
@@ -249,10 +251,10 @@ export const dictionaries = {
     },
     hero: {
       stats: [
-        { value: "10+", label: "years experience" },
+        { value: "20+", label: "years experience" },
         { value: "6 mo.", label: "labor warranty" },
         { value: "40–60", label: "min diagnostics" },
-        { value: "Mon–Sat", label: "09:00–19:00" },
+        { value: "Mon–Fri", label: "09:00–19:00" },
         { value: "7", label: "service areas" },
         { value: "0", label: "hidden fees" }
       ],
@@ -279,7 +281,7 @@ export const dictionaries = {
       eyebrow: "Why us",
       title: "Simple and honest",
       items: [
-        { title: "Over 10 years experience", text: "We work with most car brands." },
+        { title: "Over 20 years experience", text: "We work with most car brands." },
         { title: "6-month warranty", text: "On labor and installed parts." },
         { title: "Fair price", text: "We tell you the price before we start." }
       ]
@@ -320,6 +322,7 @@ export const dictionaries = {
         email: "Email",
         hours: "Hours"
       },
+      schedule: "Mon–Fri, 09:00–19:00",
       mapTitle: "Aleks-Blitz on the map",
       openMap: "Open in Google Maps",
       route: "Directions"
